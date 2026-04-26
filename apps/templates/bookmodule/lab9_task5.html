@@ -1,0 +1,22 @@
+{% extends 'layouts/base.html' %}
+
+{% block content %}
+
+<h2>Highly Rated Books Count</h2>
+
+<table border="1">
+    <tr>
+        <th>Publisher</th>
+        <th>Highly Rated Books</th>
+    </tr>
+
+    {% for pub in publishers %}
+    <tr>
+        <td>{{ pub.name }}</td>
+        <td>{{ pub.high_rated_count }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+{% endblock %}

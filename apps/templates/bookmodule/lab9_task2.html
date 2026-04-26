@@ -1,0 +1,22 @@
+{% extends 'layouts/base.html' %}
+
+{% block content %}
+
+<h2>Publishers Total Stock</h2>
+
+<table border="1">
+    <tr>
+        <th>Publisher</th>
+        <th>Total Stock</th>
+    </tr>
+
+    {% for pub in publishers %}
+    <tr>
+        <td>{{ pub.name }}</td>
+        <td>{{ pub.total_stock }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+{% endblock %}

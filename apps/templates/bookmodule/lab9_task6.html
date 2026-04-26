@@ -1,0 +1,22 @@
+{% extends 'layouts/base.html' %}
+
+{% block content %}
+
+<h2>Filtered Books Count</h2>
+
+<table border="1">
+    <tr>
+        <th>Publisher</th>
+        <th>Books Count</th>
+    </tr>
+
+    {% for pub in publishers %}
+    <tr>
+        <td>{{ pub.name }}</td>
+        <td>{{ pub.filtered_books }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+{% endblock %}

@@ -1,0 +1,26 @@
+{% extends 'layouts/base.html' %}
+
+{% block content %}
+
+<h2>Publishers Price Statistics</h2>
+
+<table border="1">
+    <tr>
+        <th>Publisher</th>
+        <th>Average Price</th>
+        <th>Min Price</th>
+        <th>Max Price</th>
+    </tr>
+
+    {% for pub in publishers %}
+    <tr>
+        <td>{{ pub.name }}</td>
+        <td>{{ pub.avg_price|floatformat:2 }}</td>
+        <td>{{ pub.min_price }}</td>
+        <td>{{ pub.max_price }}</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+{% endblock %}
